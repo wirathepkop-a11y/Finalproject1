@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#494640",
+                    "surface-container-highest": "#e6e2db",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#8b4f33",
+                    "tertiary-container": "#c7c2ba",
+                    "surface-tint": "#8b4f33",
+                    "surface-bright": "#fdf9f2",
+                    "on-primary-container": "#794126",
+                    "tertiary-fixed-dim": "#cbc6bd",
+                    "background": "#fdf9f2",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#f2dccb",
+                    "secondary-fixed-dim": "#d8c3b3",
+                    "tertiary-fixed": "#e7e2d9",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1d1b16",
+                    "surface-container-high": "#ece8e1",
+                    "surface-variant": "#e6e2db",
+                    "secondary-fixed": "#f5dece",
+                    "on-surface-variant": "#53433d",
+                    "outline-variant": "#d8c2ba",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#525049",
+                    "surface-container": "#f2ede6",
+                    "inverse-surface": "#31302c",
+                    "on-primary-fixed-variant": "#6e381e",
+                    "inverse-primary": "#ffb596",
+                    "primary-container": "#ffb08e",
+                    "surface-container-low": "#f7f3ec",
+                    "secondary": "#6c5b4e",
+                    "surface": "#fdf9f2",
+                    "on-surface": "#1c1c17",
+                    "primary-fixed-dim": "#ffb596",
+                    "on-secondary-fixed-variant": "#534438",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#615e57",
+                    "primary-fixed": "#ffdbcd",
+                    "on-background": "#1c1c17",
+                    "on-secondary-container": "#706052",
+                    "surface-dim": "#dddad3",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#25190f",
+                    "inverse-on-surface": "#f4f0e9",
+                    "on-primary-fixed": "#360f00",
+                    "outline": "#85736c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter-desktop": "24px",
+                    "unit": "8px",
+                    "margin-desktop": "80px",
+                    "gutter-mobile": "16px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fdf9f2; color: #1c1c17; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { backdrop-filter: blur(12px); background-color: rgba(253, 249, 242, 0.8); }
+        .input-field { background-color: #f2ede6; border: none; border-radius: 12px; transition: all 0.3s; }
+        .input-field:focus { box-shadow: 0 0 0 4px rgba(139, 79, 51, 0.1); background-color: #ffffff; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-on-background/80 backdrop-blur-md shadow-[0_4px_30px_rgba(139,79,51,0.08)]">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="pets">pets</span>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">MeowMind Care</h1>
+</div>
+<div class="hidden md:flex gap-6 items-center">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">หน้าหลัก</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">แพ็กเกจ</a>
+<a class="font-label-sm text-label-sm text-primary font-bold border-b-2 border-primary pb-1" href="#">ลงทะเบียน</a>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-24 pb-12 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-4xl mx-auto">
+<!-- Welcome Section -->
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">ยินดีต้อนรับสู่ครอบครัวเหมียว</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">เริ่มต้นดูแลน้องแมวของคุณด้วยเทคโนโลยี AI ที่เข้าใจความรู้สึกและสุขภาพอย่างแท้จริง</p>
+</div>
+<!-- Registration Container -->
+<div class="bg-surface-container-lowest rounded-[24px] shadow-[0_12px_40px_rgba(139,79,51,0.06)] overflow-hidden">
+<div class="grid md:grid-cols-[300px_1fr]">
+<!-- Progress Sidebar -->
+<aside class="bg-primary-fixed/30 p-8 flex flex-col gap-8 border-r border-outline-variant/20">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold">1</div>
+<div>
+<p class="font-label-sm text-label-sm text-primary font-bold">ข้อมูลเจ้าของ</p>
+<p class="text-[12px] text-on-surface-variant">Contact info</p>
+</div>
+</div>
+<div class="flex items-center gap-4 opacity-50">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">2</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface">ข้อมูลน้องแมว</p>
+<p class="text-[12px] text-on-surface-variant">Pet details</p>
+</div>
+</div>
+<div class="flex items-center gap-4 opacity-50">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">3</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface">พฤติกรรมและสุขภาพ</p>
+<p class="text-[12px] text-on-surface-variant">Lifestyle &amp; Health</p>
+</div>
+</div>
+<div class="mt-auto pt-8">
+<img alt="Care Cat" class="rounded-xl w-full h-48 object-cover shadow-md" data-alt="A warm, soft-focus photograph of a fluffy calico cat sitting comfortably in a sun-drenched living room. The lighting is golden and inviting, casting soft shadows on a cream-colored textured rug. The background is minimally decorated with neutral tones, creating a cozy and serene atmosphere that emphasizes professional yet gentle pet care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTk6f3cADiZirVIbEwAMoNHzyaVsMGOGc7xoNkl7D82rNubfPs4lq4cz75q8Ht3O3coHQWgPrRx4RyR8KsaiWkWZNHgL0elkuOgfLo2eMresg8HuLFg5y5brKwF50c-IZxt_Uc2oOnLaBbfkb1_-3MEEuJ7pDPRS4ekiawk49TE3wvJb7txeKEfcUSlsypdDPw1Dh5Jj4d2Q8uN8IHgJojV6dhyPSQnzQxIg9f0cLWsg0Sjwv77sVjmGc9ZE9VyiojzQjsUaww-QE"/>
+</div>
+</aside>
+<!-- Form Content -->
+<div class="p-8 md:p-12">
+<form action="#" class="space-y-8">
+<!-- Step 1: User Info -->
+<section>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+<h3 class="font-headline-md text-headline-md text-primary">ข้อมูลผู้ดูแล</h3>
+</div>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">ชื่อ-นามสกุล</label>
+<input class="input-field p-4 text-body-md" placeholder="พิมพ์ชื่อของคุณ" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">เบอร์โทรศัพท์</label>
+<input class="input-field p-4 text-body-md" placeholder="08x-xxx-xxxx" type="tel"/>
+</div>
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">อีเมล</label>
+<input class="input-field p-4 text-body-md" placeholder="example@meowmind.com" type="email"/>
+</div>
+</div>
+</section>
+<hr class="border-outline-variant/30"/>
+<!-- Step 2: Pet Basics -->
+<section>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="pets">pets</span>
+<h3 class="font-headline-md text-headline-md text-primary">ข้อมูลเบื้องต้นของน้องแมว</h3>
+</div>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">ชื่อน้องแมว</label>
+<input class="input-field p-4 text-body-md" placeholder="ชื่อเล่นสุดน่ารัก" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">สายพันธุ์</label>
+<select class="input-field p-4 text-body-md appearance-none">
+<option>เปอร์เซีย</option>
+<option>บริติช ช็อตแฮร์</option>
+<option>สก็อตติช โฟลด์</option>
+<option>ไทย (วิเชียรมาศ/ขาวมณี)</option>
+<option>อื่นๆ</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">อายุ (ปี)</label>
+<input class="input-field p-4 text-body-md" placeholder="เช่น 2" type="number"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">น้ำหนัก (กก.)</label>
+<input class="input-field p-4 text-body-md" placeholder="เช่น 4.5" step="0.1" type="number"/>
+</div>
+</div>
+</section>
+<hr class="border-outline-variant/30"/>
+<!-- Step 3: Personality & Medical -->
+<section>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+<h3 class="font-headline-md text-headline-md text-primary">นิสัยและสุขภาพ</h3>
+</div>
+<div class="space-y-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">บุคลิกภาพ (เลือกที่ตรงที่สุด)</label>
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full border border-primary text-primary font-label-sm hover:bg-primary hover:text-white transition-all" type="button">ขี้อ้อน</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant font-label-sm hover:border-primary transition-all" type="button">โลกส่วนตัวสูง</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant font-label-sm hover:border-primary transition-all" type="button">ซนมาก</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant font-label-sm hover:border-primary transition-all" type="button">ช่างคุย</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">ประวัติการแพ้ยาหรืออาหาร</label>
+<textarea class="input-field p-4 text-body-md" placeholder="ไม่มี หรือ ระบุรายละเอียด..." rows="3"></textarea>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-1">วันนัดตรวจสุขภาพครั้งล่าสุด</label>
+<input class="input-field p-4 text-body-md" type="date"/>
+</div>
+</div>
+</section>
+<!-- AI Insight Notice -->
+<div class="bg-secondary-container/30 p-6 rounded-2xl flex gap-4 items-start border border-secondary-container">
+<span class="material-symbols-outlined text-secondary" data-icon="auto_awesome">auto_awesome</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-secondary-container font-bold mb-1">AI Smart Tip</p>
+<p class="font-body-md text-[14px] text-on-secondary-container opacity-80">การให้ข้อมูลที่ละเอียดช่วยให้ AI ของ MeowMind วิเคราะห์อารมณ์และแจ้งเตือนสุขภาพได้แม่นยำขึ้น 200%</p>
+</div>
+</div>
+<!-- Form Actions -->
+<div class="pt-6 flex flex-col md:flex-row gap-4 justify-end">
+<button class="px-8 py-4 font-label-sm text-label-sm text-secondary hover:bg-secondary-container/20 rounded-full transition-all" type="button">บันทึกร่าง</button>
+<button class="px-10 py-4 font-label-sm text-label-sm bg-gradient-to-r from-[#8b4f33] to-[#a66a4f] text-white rounded-full shadow-lg hover:shadow-xl active:scale-95 transition-all" type="submit">
+                                    ลงทะเบียนและเริ่มต้นดูแล
+                                </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- Visual Decoration -->
+<div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="bg-surface-container p-6 rounded-2xl text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="verified_user">verified_user</span>
+<p class="font-label-sm text-[12px]">ปลอดภัยและส่วนตัว</p>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="monitoring">monitoring</span>
+<p class="font-label-sm text-[12px]">วิเคราะห์เรียลไทม์</p>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="notifications_active">notifications_active</span>
+<p class="font-label-sm text-[12px]">แจ้งเตือนทันใจ</p>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="support_agent">support_agent</span>
+<p class="font-label-sm text-[12px]">ปรึกษาผู้เชี่ยวชาญ</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-12 gap-8 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-headline-md text-primary font-bold">MeowMind Care</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 MeowMind Care. ดูแลด้วยใจ เข้าใจด้วย AI</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">เกี่ยวกับเรา</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">บริการของเรา</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">นโยบายความเป็นส่วนตัว</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">ติดต่อเรา</a>
+</div>
+</div>
+</footer>
+<!-- Mobile Navigation Bar -->
+<nav class="fixed bottom-0 w-full rounded-t-xl z-50 md:hidden bg-surface-container shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<div class="flex justify-around items-center w-full px-margin-mobile py-3">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-[10px]">หน้าหลัก</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="sell">sell</span>
+<span class="font-label-sm text-[10px]">แพ็กเกจ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+<span class="font-label-sm text-[10px]">แดชบอร์ด</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-[10px]">โปรไฟล์</span>
+</a>
+</div>
+</nav>
+</body></html>
+</body>
+</html>
